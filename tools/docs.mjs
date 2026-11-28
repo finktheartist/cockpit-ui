@@ -151,6 +151,7 @@ put('gallery/index.html', `<!doctype html>
     <p class="links">
       <a class="pill" href="https://github.com/${REPO}" target="_blank" rel="noopener">The repo on GitHub</a>
       <a class="pill" href="https://x.com/crtvTeknologist" target="_blank" rel="noopener">@crtvTeknologist on X</a>
+      <a class="pill" href="https://www.instagram.com/finktheartist/" target="_blank" rel="noopener">@finktheartist on Instagram</a>
     </p>
   </header>
   <main class="grid" id="grid"></main>
